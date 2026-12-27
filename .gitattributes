@@ -1,0 +1,16 @@
+# Preserve exact byte-for-byte line endings for SHA-256-verified files across Linux, macOS, and Windows.
+* text=auto
+
+# Frozen 2024 baseline files & bundled canonical instances (SHA-256 recorded with CRLF):
+main.py text eol=crlf
+TLA.py text eol=crlf
+exact.py text eol=crlf
+temp_model_for_fixing.py text eol=crlf
+CFLDP*.py text eol=crlf
+result_9.csv text eol=crlf
+result_15.csv text eol=crlf
+prototype/data/instances/*.json text eol=crlf
+
+# Binary assets:
+*.pdf binary
+*.xlsx binary

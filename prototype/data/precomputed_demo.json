@@ -1,0 +1,517 @@
+{
+ "schema": "cfldp.precomputed_demo.v1",
+ "provenance": {
+  "label": "Prototype-computed demo (NOT Gurobi research data)",
+  "generated_at_utc": "2026-12-27T16:31:27+00:00",
+  "solver": "prototype/core/cfldp.py: TLA segmentation port + SciPy HiGHS MILP; exact by exhaustive enumeration",
+  "note": "Research Gurobi numbers live in data/research_runs.json. These demo cases are reproducible with tools/build_data.py and do not depend on a Gurobi licence."
+ },
+ "cases": [
+  {
+   "n_customer": 80,
+   "seed": 100,
+   "beta": 1.0,
+   "lambda": 1.0,
+   "theta": 1.0,
+   "budget": 5,
+   "runs": [
+    {
+     "epsilon": 0.05,
+     "solver": "SciPy milp / HiGHS (open source)",
+     "solver_version": "1.18.1",
+     "status": "optimal",
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "mip_gap": 0.0,
+     "tla_time_ms": 80.41,
+     "milp_time_ms": 159.03,
+     "selected": [
+      {
+       "site": 79,
+       "scenario": 1,
+       "cost": 1,
+       "attractiveness": 1.0
+      },
+      {
+       "site": 65,
+       "scenario": 1,
+       "cost": 1,
+       "attractiveness": 1.0
+      },
+      {
+       "site": 54,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      }
+     ],
+     "milp_objective": 31.369670507054586,
+     "true_objective": 29.024730973594988,
+     "legacy_additive_metric": 30.335821334099276,
+     "budget_used": 5,
+     "facility_count": 3,
+     "metrics": {
+      "exact_objective": 29.024730973594988,
+      "relative_error_true": 0.0,
+      "relative_error_legacy_additive": -0.045171490536709595,
+      "milp_bound_overestimate": 0.0807910859050817
+     }
+    },
+    {
+     "epsilon": 0.01,
+     "solver": "SciPy milp / HiGHS (open source)",
+     "solver_version": "1.18.1",
+     "status": "optimal",
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "mip_gap": 2.73519516970215e-09,
+     "tla_time_ms": 207.73,
+     "milp_time_ms": 321.5,
+     "selected": [
+      {
+       "site": 79,
+       "scenario": 1,
+       "cost": 1,
+       "attractiveness": 1.0
+      },
+      {
+       "site": 65,
+       "scenario": 1,
+       "cost": 1,
+       "attractiveness": 1.0
+      },
+      {
+       "site": 54,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      }
+     ],
+     "milp_objective": 30.00435660112571,
+     "true_objective": 29.024730973594988,
+     "legacy_additive_metric": 30.335821334099276,
+     "budget_used": 5,
+     "facility_count": 3,
+     "metrics": {
+      "exact_objective": 29.024730973594988,
+      "relative_error_true": 0.0,
+      "relative_error_legacy_additive": -0.045171490536709595,
+      "milp_bound_overestimate": 0.03375141111288609
+     }
+    }
+   ],
+   "exact": {
+    "status": "optimal",
+    "message": "exhaustive enumeration over all budget-feasible assignments with admissible upper-bound pruning",
+    "estimated_configurations": 56428,
+    "nodes_visited": 29063,
+    "time_ms": 794.6853002067655,
+    "certified": true,
+    "exact_objective": 29.024730973594988,
+    "selected": [
+     {
+      "site": 79,
+      "scenario": 1,
+      "cost": 1,
+      "attractiveness": 1.0
+     },
+     {
+      "site": 65,
+      "scenario": 1,
+      "cost": 1,
+      "attractiveness": 1.0
+     },
+     {
+      "site": 54,
+      "scenario": 4,
+      "cost": 3,
+      "attractiveness": 4.0
+     }
+    ],
+    "solver": "prototype exhaustive enumeration (open source, certified for small instances)"
+   }
+  },
+  {
+   "n_customer": 80,
+   "seed": 100,
+   "beta": 1.0,
+   "lambda": 1.0,
+   "theta": 1.0,
+   "budget": 9,
+   "runs": [
+    {
+     "epsilon": 0.05,
+     "solver": "SciPy milp / HiGHS (open source)",
+     "solver_version": "1.18.1",
+     "status": "optimal",
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "mip_gap": 7.533856630354937e-09,
+     "tla_time_ms": 79.6,
+     "milp_time_ms": 266.43,
+     "selected": [
+      {
+       "site": 79,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 65,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 54,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      }
+     ],
+     "milp_objective": 53.86972579296998,
+     "true_objective": 49.08636399396554,
+     "legacy_additive_metric": 54.036741003840596,
+     "budget_used": 9,
+     "facility_count": 3,
+     "metrics": {}
+    },
+    {
+     "epsilon": 0.01,
+     "solver": "SciPy milp / HiGHS (open source)",
+     "solver_version": "1.18.1",
+     "status": "optimal",
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "mip_gap": 0.0,
+     "tla_time_ms": 194.42,
+     "milp_time_ms": 697.06,
+     "selected": [
+      {
+       "site": 79,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 51,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 54,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      }
+     ],
+     "milp_objective": 51.167174042461575,
+     "true_objective": 49.147018159244396,
+     "legacy_additive_metric": 54.18098240105119,
+     "budget_used": 9,
+     "facility_count": 3,
+     "metrics": {}
+    }
+   ]
+  },
+  {
+   "n_customer": 80,
+   "seed": 100,
+   "beta": 1.0,
+   "lambda": 1.0,
+   "theta": 1.0,
+   "budget": 15,
+   "runs": [
+    {
+     "epsilon": 0.05,
+     "solver": "SciPy milp / HiGHS (open source)",
+     "solver_version": "1.18.1",
+     "status": "optimal",
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "mip_gap": 5.0040778637830794e-09,
+     "tla_time_ms": 82.66,
+     "milp_time_ms": 209.84,
+     "selected": [
+      {
+       "site": 59,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 79,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 65,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 54,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 14,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      }
+     ],
+     "milp_objective": 81.14025850380534,
+     "true_objective": 73.10925860632427,
+     "legacy_additive_metric": 86.75068232334554,
+     "budget_used": 15,
+     "facility_count": 5,
+     "metrics": {}
+    }
+   ]
+  },
+  {
+   "n_customer": 30,
+   "seed": 100,
+   "beta": 1.0,
+   "lambda": 1.0,
+   "theta": 1.0,
+   "budget": 5,
+   "runs": [
+    {
+     "epsilon": 0.05,
+     "solver": "SciPy milp / HiGHS (open source)",
+     "solver_version": "1.18.1",
+     "status": "optimal",
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "mip_gap": 1.1315279994328253e-08,
+     "tla_time_ms": 23.2,
+     "milp_time_ms": 34.25,
+     "selected": [
+      {
+       "site": 5,
+       "scenario": 1,
+       "cost": 1,
+       "attractiveness": 1.0
+      },
+      {
+       "site": 6,
+       "scenario": 1,
+       "cost": 1,
+       "attractiveness": 1.0
+      },
+      {
+       "site": 13,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      }
+     ],
+     "milp_objective": 19.042480397910506,
+     "true_objective": 17.305623159275285,
+     "legacy_additive_metric": 18.41713510257121,
+     "budget_used": 5,
+     "facility_count": 3,
+     "metrics": {
+      "exact_objective": 17.305623159275285,
+      "relative_error_true": 0.0,
+      "relative_error_legacy_additive": -0.0642283686097826,
+      "milp_bound_overestimate": 0.10036375013195166
+     }
+    },
+    {
+     "epsilon": 0.01,
+     "solver": "SciPy milp / HiGHS (open source)",
+     "solver_version": "1.18.1",
+     "status": "optimal",
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "mip_gap": 0.0,
+     "tla_time_ms": 51.94,
+     "milp_time_ms": 101.51,
+     "selected": [
+      {
+       "site": 5,
+       "scenario": 1,
+       "cost": 1,
+       "attractiveness": 1.0
+      },
+      {
+       "site": 6,
+       "scenario": 1,
+       "cost": 1,
+       "attractiveness": 1.0
+      },
+      {
+       "site": 13,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      }
+     ],
+     "milp_objective": 18.06450173061845,
+     "true_objective": 17.305623159275285,
+     "legacy_additive_metric": 18.41713510257121,
+     "budget_used": 5,
+     "facility_count": 3,
+     "metrics": {
+      "exact_objective": 17.305623159275285,
+      "relative_error_true": 0.0,
+      "relative_error_legacy_additive": -0.0642283686097826,
+      "milp_bound_overestimate": 0.043851559944342616
+     }
+    }
+   ],
+   "exact": {
+    "status": "optimal",
+    "message": "exhaustive enumeration over all budget-feasible assignments with admissible upper-bound pruning",
+    "estimated_configurations": 1450,
+    "nodes_visited": 561,
+    "time_ms": 7.477000122889876,
+    "certified": true,
+    "exact_objective": 17.305623159275285,
+    "selected": [
+     {
+      "site": 5,
+      "scenario": 1,
+      "cost": 1,
+      "attractiveness": 1.0
+     },
+     {
+      "site": 6,
+      "scenario": 1,
+      "cost": 1,
+      "attractiveness": 1.0
+     },
+     {
+      "site": 13,
+      "scenario": 4,
+      "cost": 3,
+      "attractiveness": 4.0
+     }
+    ],
+    "solver": "prototype exhaustive enumeration (open source, certified for small instances)"
+   }
+  },
+  {
+   "n_customer": 30,
+   "seed": 100,
+   "beta": 1.0,
+   "lambda": 1.0,
+   "theta": 1.0,
+   "budget": 9,
+   "runs": [
+    {
+     "epsilon": 0.05,
+     "solver": "SciPy milp / HiGHS (open source)",
+     "solver_version": "1.18.1",
+     "status": "optimal",
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "mip_gap": 0.0,
+     "tla_time_ms": 22.65,
+     "milp_time_ms": 39.49,
+     "selected": [
+      {
+       "site": 5,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 6,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 13,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      }
+     ],
+     "milp_objective": 30.282729392519457,
+     "true_objective": 26.935310387513017,
+     "legacy_additive_metric": 30.499094960033194,
+     "budget_used": 9,
+     "facility_count": 3,
+     "metrics": {
+      "exact_objective": 26.935310387513017,
+      "relative_error_true": 0.0,
+      "relative_error_legacy_additive": -0.13230902192136304,
+      "milp_bound_overestimate": 0.12427623654035468
+     }
+    },
+    {
+     "epsilon": 0.01,
+     "solver": "SciPy milp / HiGHS (open source)",
+     "solver_version": "1.18.1",
+     "status": "optimal",
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "mip_gap": 1.571506620707995e-09,
+     "tla_time_ms": 54.64,
+     "milp_time_ms": 153.32,
+     "selected": [
+      {
+       "site": 5,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 6,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      },
+      {
+       "site": 13,
+       "scenario": 4,
+       "cost": 3,
+       "attractiveness": 4.0
+      }
+     ],
+     "milp_objective": 28.392164347697825,
+     "true_objective": 26.935310387513017,
+     "legacy_additive_metric": 30.499094960033194,
+     "budget_used": 9,
+     "facility_count": 3,
+     "metrics": {
+      "exact_objective": 26.935310387513017,
+      "relative_error_true": 0.0,
+      "relative_error_legacy_additive": -0.13230902192136304,
+      "milp_bound_overestimate": 0.05408714209063631
+     }
+    }
+   ],
+   "exact": {
+    "status": "optimal",
+    "message": "exhaustive enumeration over all budget-feasible assignments with admissible upper-bound pruning",
+    "estimated_configurations": 20575,
+    "nodes_visited": 2002,
+    "time_ms": 25.8861999027431,
+    "certified": true,
+    "exact_objective": 26.935310387513017,
+    "selected": [
+     {
+      "site": 5,
+      "scenario": 4,
+      "cost": 3,
+      "attractiveness": 4.0
+     },
+     {
+      "site": 6,
+      "scenario": 4,
+      "cost": 3,
+      "attractiveness": 4.0
+     },
+     {
+      "site": 13,
+      "scenario": 4,
+      "cost": 3,
+      "attractiveness": 4.0
+     }
+    ],
+    "solver": "prototype exhaustive enumeration (open source, certified for small instances)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1183 @@
+{
+ "schema": "cfldp.instance.v1",
+ "provenance": {
+  "generator": "python_random_parity",
+  "source": "reimplementation of main.py lines 10-73 (seed, sample, randint order preserved)",
+  "seed": 100,
+  "python_random_note": "Regenerate only with Python's random module (Mersenne Twister, random.sample selection order, randint = _randbelow). Other languages' PRNGs will not reproduce these instances.",
+  "exported_by": "prototype/tools/build_data.py"
+ },
+ "params": {
+  "n_customer": 120,
+  "seed": 100,
+  "map_size": 100,
+  "attractiveness_attributes": 2,
+  "levels_per_attribute": 2,
+  "potential_location": 40,
+  "existing_competitive_facilities": 13,
+  "available_locations": 27
+ },
+ "customers": [
+  {
+   "id": 1,
+   "x": 58,
+   "y": 82,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 2,
+   "x": 50,
+   "y": 17,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 3,
+   "x": 80,
+   "y": 71,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 4,
+   "x": 97,
+   "y": 7,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 5,
+   "x": 78,
+   "y": 32,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 6,
+   "x": 92,
+   "y": 80,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 7,
+   "x": 65,
+   "y": 92,
+   "weight": 5,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 8,
+   "x": 38,
+   "y": 89,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 9,
+   "x": 76,
+   "y": 44,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 10,
+   "x": 68,
+   "y": 88,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 11,
+   "x": 44,
+   "y": 70,
+   "weight": 5,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 12,
+   "x": 47,
+   "y": 62,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 13,
+   "x": 52,
+   "y": 98,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 14,
+   "x": 8,
+   "y": 13,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 15,
+   "x": 39,
+   "y": 84,
+   "weight": 3,
+   "role": "competitor"
+  },
+  {
+   "id": 16,
+   "x": 56,
+   "y": 33,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 17,
+   "x": 31,
+   "y": 91,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 18,
+   "x": 92,
+   "y": 56,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 19,
+   "x": 99,
+   "y": 66,
+   "weight": 2,
+   "role": "competitor"
+  },
+  {
+   "id": 20,
+   "x": 64,
+   "y": 75,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 21,
+   "x": 33,
+   "y": 19,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 22,
+   "x": 8,
+   "y": 87,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 23,
+   "x": 75,
+   "y": 42,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 24,
+   "x": 22,
+   "y": 7,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 25,
+   "x": 97,
+   "y": 36,
+   "weight": 5,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 26,
+   "x": 91,
+   "y": 90,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 27,
+   "x": 16,
+   "y": 92,
+   "weight": 5,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 28,
+   "x": 7,
+   "y": 77,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 29,
+   "x": 29,
+   "y": 40,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 30,
+   "x": 68,
+   "y": 80,
+   "weight": 4,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 31,
+   "x": 28,
+   "y": 84,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 32,
+   "x": 96,
+   "y": 94,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 33,
+   "x": 73,
+   "y": 46,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 34,
+   "x": 43,
+   "y": 59,
+   "weight": 5,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 35,
+   "x": 2,
+   "y": 89,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 36,
+   "x": 15,
+   "y": 61,
+   "weight": 2,
+   "role": "competitor"
+  },
+  {
+   "id": 37,
+   "x": 25,
+   "y": 68,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 38,
+   "x": 16,
+   "y": 93,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 39,
+   "x": 77,
+   "y": 27,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 40,
+   "x": 6,
+   "y": 50,
+   "weight": 5,
+   "role": "competitor"
+  },
+  {
+   "id": 41,
+   "x": 93,
+   "y": 14,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 42,
+   "x": 52,
+   "y": 87,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 43,
+   "x": 92,
+   "y": 20,
+   "weight": 5,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 44,
+   "x": 80,
+   "y": 85,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 45,
+   "x": 83,
+   "y": 62,
+   "weight": 5,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 46,
+   "x": 70,
+   "y": 5,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 47,
+   "x": 90,
+   "y": 57,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 48,
+   "x": 21,
+   "y": 7,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 49,
+   "x": 61,
+   "y": 97,
+   "weight": 5,
+   "role": "competitor"
+  },
+  {
+   "id": 50,
+   "x": 7,
+   "y": 26,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 51,
+   "x": 32,
+   "y": 21,
+   "weight": 4,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 52,
+   "x": 13,
+   "y": 5,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 53,
+   "x": 18,
+   "y": 28,
+   "weight": 1,
+   "role": "competitor"
+  },
+  {
+   "id": 54,
+   "x": 83,
+   "y": 12,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 55,
+   "x": 16,
+   "y": 33,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 56,
+   "x": 9,
+   "y": 89,
+   "weight": 3,
+   "role": "competitor"
+  },
+  {
+   "id": 57,
+   "x": 94,
+   "y": 52,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 58,
+   "x": 5,
+   "y": 70,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 59,
+   "x": 55,
+   "y": 61,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 60,
+   "x": 58,
+   "y": 44,
+   "weight": 3,
+   "role": "competitor"
+  },
+  {
+   "id": 61,
+   "x": 90,
+   "y": 59,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 62,
+   "x": 68,
+   "y": 25,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 63,
+   "x": 78,
+   "y": 75,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 64,
+   "x": 33,
+   "y": 54,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 65,
+   "x": 19,
+   "y": 27,
+   "weight": 3,
+   "role": "competitor"
+  },
+  {
+   "id": 66,
+   "x": 53,
+   "y": 10,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 67,
+   "x": 77,
+   "y": 35,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 68,
+   "x": 52,
+   "y": 34,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 69,
+   "x": 91,
+   "y": 13,
+   "weight": 5,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 70,
+   "x": 25,
+   "y": 30,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 71,
+   "x": 7,
+   "y": 50,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 72,
+   "x": 35,
+   "y": 1,
+   "weight": 2,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 73,
+   "x": 35,
+   "y": 39,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 74,
+   "x": 5,
+   "y": 4,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 75,
+   "x": 72,
+   "y": 38,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 76,
+   "x": 30,
+   "y": 52,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 77,
+   "x": 2,
+   "y": 84,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 78,
+   "x": 11,
+   "y": 29,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 79,
+   "x": 39,
+   "y": 83,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 80,
+   "x": 83,
+   "y": 93,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 81,
+   "x": 81,
+   "y": 3,
+   "weight": 2,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 82,
+   "x": 12,
+   "y": 75,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 83,
+   "x": 46,
+   "y": 42,
+   "weight": 4,
+   "role": "competitor"
+  },
+  {
+   "id": 84,
+   "x": 87,
+   "y": 57,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 85,
+   "x": 5,
+   "y": 94,
+   "weight": 2,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 86,
+   "x": 99,
+   "y": 24,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 87,
+   "x": 11,
+   "y": 3,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 88,
+   "x": 89,
+   "y": 80,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 89,
+   "x": 46,
+   "y": 71,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 90,
+   "x": 19,
+   "y": 21,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 91,
+   "x": 90,
+   "y": 1,
+   "weight": 5,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 92,
+   "x": 88,
+   "y": 95,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 93,
+   "x": 2,
+   "y": 91,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 94,
+   "x": 41,
+   "y": 65,
+   "weight": 1,
+   "role": "competitor"
+  },
+  {
+   "id": 95,
+   "x": 51,
+   "y": 23,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 96,
+   "x": 49,
+   "y": 49,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 97,
+   "x": 94,
+   "y": 58,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 98,
+   "x": 26,
+   "y": 28,
+   "weight": 4,
+   "role": "competitor"
+  },
+  {
+   "id": 99,
+   "x": 21,
+   "y": 77,
+   "weight": 4,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 100,
+   "x": 74,
+   "y": 71,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 101,
+   "x": 35,
+   "y": 10,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 102,
+   "x": 81,
+   "y": 59,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 103,
+   "x": 82,
+   "y": 96,
+   "weight": 2,
+   "role": "competitor"
+  },
+  {
+   "id": 104,
+   "x": 18,
+   "y": 56,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 105,
+   "x": 75,
+   "y": 75,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 106,
+   "x": 65,
+   "y": 15,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 107,
+   "x": 84,
+   "y": 39,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 108,
+   "x": 17,
+   "y": 15,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 109,
+   "x": 75,
+   "y": 79,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 110,
+   "x": 29,
+   "y": 7,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 111,
+   "x": 51,
+   "y": 59,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 112,
+   "x": 56,
+   "y": 91,
+   "weight": 3,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 113,
+   "x": 45,
+   "y": 12,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 114,
+   "x": 9,
+   "y": 6,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 115,
+   "x": 57,
+   "y": 54,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 116,
+   "x": 3,
+   "y": 73,
+   "weight": 5,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 117,
+   "x": 20,
+   "y": 62,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 118,
+   "x": 14,
+   "y": 89,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 119,
+   "x": 12,
+   "y": 38,
+   "weight": 4,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 120,
+   "x": 81,
+   "y": 87,
+   "weight": 1,
+   "role": "controlled_candidate"
+  }
+ ],
+ "potential_site_ids": [
+  19,
+  59,
+  119,
+  99,
+  23,
+  91,
+  51,
+  94,
+  45,
+  56,
+  65,
+  103,
+  15,
+  69,
+  16,
+  11,
+  95,
+  118,
+  34,
+  7,
+  85,
+  83,
+  27,
+  43,
+  30,
+  40,
+  98,
+  116,
+  120,
+  25,
+  112,
+  48,
+  81,
+  53,
+  113,
+  52,
+  60,
+  72,
+  36,
+  49
+ ],
+ "competitor_facilities": [
+  {
+   "id": 65,
+   "x": 19,
+   "y": 27,
+   "attractiveness": 5
+  },
+  {
+   "id": 94,
+   "x": 41,
+   "y": 65,
+   "attractiveness": 4
+  },
+  {
+   "id": 103,
+   "x": 82,
+   "y": 96,
+   "attractiveness": 3
+  },
+  {
+   "id": 19,
+   "x": 99,
+   "y": 66,
+   "attractiveness": 3
+  },
+  {
+   "id": 40,
+   "x": 6,
+   "y": 50,
+   "attractiveness": 5
+  },
+  {
+   "id": 56,
+   "x": 9,
+   "y": 89,
+   "attractiveness": 4
+  },
+  {
+   "id": 49,
+   "x": 61,
+   "y": 97,
+   "attractiveness": 4
+  },
+  {
+   "id": 15,
+   "x": 39,
+   "y": 84,
+   "attractiveness": 3
+  },
+  {
+   "id": 53,
+   "x": 18,
+   "y": 28,
+   "attractiveness": 5
+  },
+  {
+   "id": 98,
+   "x": 26,
+   "y": 28,
+   "attractiveness": 5
+  },
+  {
+   "id": 60,
+   "x": 58,
+   "y": 44,
+   "attractiveness": 3
+  },
+  {
+   "id": 83,
+   "x": 46,
+   "y": 42,
+   "attractiveness": 4
+  },
+  {
+   "id": 36,
+   "x": 15,
+   "y": 61,
+   "attractiveness": 3
+  }
+ ],
+ "controlled_sites": [
+  {
+   "id": 59,
+   "x": 55,
+   "y": 61,
+   "label": "S59"
+  },
+  {
+   "id": 119,
+   "x": 12,
+   "y": 38,
+   "label": "S119"
+  },
+  {
+   "id": 99,
+   "x": 21,
+   "y": 77,
+   "label": "S99"
+  },
+  {
+   "id": 23,
+   "x": 75,
+   "y": 42,
+   "label": "S23"
+  },
+  {
+   "id": 91,
+   "x": 90,
+   "y": 1,
+   "label": "S91"
+  },
+  {
+   "id": 51,
+   "x": 32,
+   "y": 21,
+   "label": "S51"
+  },
+  {
+   "id": 45,
+   "x": 83,
+   "y": 62,
+   "label": "S45"
+  },
+  {
+   "id": 69,
+   "x": 91,
+   "y": 13,
+   "label": "S69"
+  },
+  {
+   "id": 16,
+   "x": 56,
+   "y": 33,
+   "label": "S16"
+  },
+  {
+   "id": 11,
+   "x": 44,
+   "y": 70,
+   "label": "S11"
+  },
+  {
+   "id": 95,
+   "x": 51,
+   "y": 23,
+   "label": "S95"
+  },
+  {
+   "id": 118,
+   "x": 14,
+   "y": 89,
+   "label": "S118"
+  },
+  {
+   "id": 34,
+   "x": 43,
+   "y": 59,
+   "label": "S34"
+  },
+  {
+   "id": 7,
+   "x": 65,
+   "y": 92,
+   "label": "S7"
+  },
+  {
+   "id": 85,
+   "x": 5,
+   "y": 94,
+   "label": "S85"
+  },
+  {
+   "id": 27,
+   "x": 16,
+   "y": 92,
+   "label": "S27"
+  },
+  {
+   "id": 43,
+   "x": 92,
+   "y": 20,
+   "label": "S43"
+  },
+  {
+   "id": 30,
+   "x": 68,
+   "y": 80,
+   "label": "S30"
+  },
+  {
+   "id": 116,
+   "x": 3,
+   "y": 73,
+   "label": "S116"
+  },
+  {
+   "id": 120,
+   "x": 81,
+   "y": 87,
+   "label": "S120"
+  },
+  {
+   "id": 25,
+   "x": 97,
+   "y": 36,
+   "label": "S25"
+  },
+  {
+   "id": 112,
+   "x": 56,
+   "y": 91,
+   "label": "S112"
+  },
+  {
+   "id": 48,
+   "x": 21,
+   "y": 7,
+   "label": "S48"
+  },
+  {
+   "id": 81,
+   "x": 81,
+   "y": 3,
+   "label": "S81"
+  },
+  {
+   "id": 113,
+   "x": 45,
+   "y": 12,
+   "label": "S113"
+  },
+  {
+   "id": 52,
+   "x": 13,
+   "y": 5,
+   "label": "S52"
+  },
+  {
+   "id": 72,
+   "x": 35,
+   "y": 1,
+   "label": "S72"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": 1,
+   "levels": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": 2,
+   "levels": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 3,
+   "levels": [
+    1,
+    0
+   ]
+  },
+  {
+   "id": 4,
+   "levels": [
+    1,
+    1
+   ]
+  }
+ ],
+ "distance_rule": {
+  "same_node": 0.1,
+  "other": "round(euclidean, 2)",
+  "utility": "attractiveness(r) * (distance + 1)^(-beta)"
+ }
+}

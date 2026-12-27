@@ -1,0 +1,3 @@
+# Runtime dependencies for the CFLDP solver and benchmark suite (Python 3.12+).
+# SciPy supplies the open-source HiGHS MILP solver.
+scipy>=1.9,<2

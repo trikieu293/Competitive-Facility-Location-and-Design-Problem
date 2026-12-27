@@ -1,0 +1,343 @@
+{
+ "schema": "cfldp.instance.v1",
+ "provenance": {
+  "generator": "python_random_parity",
+  "source": "reimplementation of main.py lines 10-73 (seed, sample, randint order preserved)",
+  "seed": 101,
+  "python_random_note": "Regenerate only with Python's random module (Mersenne Twister, random.sample selection order, randint = _randbelow). Other languages' PRNGs will not reproduce these instances.",
+  "exported_by": "prototype/tools/build_data.py"
+ },
+ "params": {
+  "n_customer": 30,
+  "seed": 101,
+  "map_size": 100,
+  "attractiveness_attributes": 2,
+  "levels_per_attribute": 2,
+  "potential_location": 10,
+  "existing_competitive_facilities": 3,
+  "available_locations": 7
+ },
+ "customers": [
+  {
+   "id": 1,
+   "x": 63,
+   "y": 89,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 2,
+   "x": 28,
+   "y": 43,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 3,
+   "x": 57,
+   "y": 10,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 4,
+   "x": 33,
+   "y": 25,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 5,
+   "x": 21,
+   "y": 12,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 6,
+   "x": 57,
+   "y": 99,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 7,
+   "x": 69,
+   "y": 47,
+   "weight": 4,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 8,
+   "x": 25,
+   "y": 61,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 9,
+   "x": 42,
+   "y": 31,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 10,
+   "x": 82,
+   "y": 52,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 11,
+   "x": 55,
+   "y": 27,
+   "weight": 3,
+   "role": "customer_only"
+  },
+  {
+   "id": 12,
+   "x": 9,
+   "y": 56,
+   "weight": 2,
+   "role": "competitor"
+  },
+  {
+   "id": 13,
+   "x": 60,
+   "y": 39,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 14,
+   "x": 28,
+   "y": 15,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 15,
+   "x": 84,
+   "y": 80,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 16,
+   "x": 88,
+   "y": 43,
+   "weight": 1,
+   "role": "customer_only"
+  },
+  {
+   "id": 17,
+   "x": 86,
+   "y": 35,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 18,
+   "x": 51,
+   "y": 49,
+   "weight": 5,
+   "role": "competitor"
+  },
+  {
+   "id": 19,
+   "x": 30,
+   "y": 55,
+   "weight": 3,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 20,
+   "x": 10,
+   "y": 52,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 21,
+   "x": 96,
+   "y": 86,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 22,
+   "x": 54,
+   "y": 1,
+   "weight": 1,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 23,
+   "x": 60,
+   "y": 28,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 24,
+   "x": 69,
+   "y": 13,
+   "weight": 5,
+   "role": "customer_only"
+  },
+  {
+   "id": 25,
+   "x": 45,
+   "y": 3,
+   "weight": 4,
+   "role": "customer_only"
+  },
+  {
+   "id": 26,
+   "x": 48,
+   "y": 91,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 27,
+   "x": 47,
+   "y": 2,
+   "weight": 2,
+   "role": "customer_only"
+  },
+  {
+   "id": 28,
+   "x": 34,
+   "y": 73,
+   "weight": 2,
+   "role": "controlled_candidate"
+  },
+  {
+   "id": 29,
+   "x": 20,
+   "y": 5,
+   "weight": 5,
+   "role": "competitor"
+  },
+  {
+   "id": 30,
+   "x": 56,
+   "y": 24,
+   "weight": 4,
+   "role": "customer_only"
+  }
+ ],
+ "potential_site_ids": [
+  19,
+  28,
+  7,
+  18,
+  12,
+  15,
+  2,
+  22,
+  17,
+  29
+ ],
+ "competitor_facilities": [
+  {
+   "id": 29,
+   "x": 20,
+   "y": 5,
+   "attractiveness": 3
+  },
+  {
+   "id": 18,
+   "x": 51,
+   "y": 49,
+   "attractiveness": 3
+  },
+  {
+   "id": 12,
+   "x": 9,
+   "y": 56,
+   "attractiveness": 3
+  }
+ ],
+ "controlled_sites": [
+  {
+   "id": 19,
+   "x": 30,
+   "y": 55,
+   "label": "S19"
+  },
+  {
+   "id": 28,
+   "x": 34,
+   "y": 73,
+   "label": "S28"
+  },
+  {
+   "id": 7,
+   "x": 69,
+   "y": 47,
+   "label": "S7"
+  },
+  {
+   "id": 15,
+   "x": 84,
+   "y": 80,
+   "label": "S15"
+  },
+  {
+   "id": 2,
+   "x": 28,
+   "y": 43,
+   "label": "S2"
+  },
+  {
+   "id": 22,
+   "x": 54,
+   "y": 1,
+   "label": "S22"
+  },
+  {
+   "id": 17,
+   "x": 86,
+   "y": 35,
+   "label": "S17"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": 1,
+   "levels": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": 2,
+   "levels": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 3,
+   "levels": [
+    1,
+    0
+   ]
+  },
+  {
+   "id": 4,
+   "levels": [
+    1,
+    1
+   ]
+  }
+ ],
+ "distance_rule": {
+  "same_node": 0.1,
+  "other": "round(euclidean, 2)",
+  "utility": "attractiveness(r) * (distance + 1)^(-beta)"
+ }
+}

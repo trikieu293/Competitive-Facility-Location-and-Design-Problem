@@ -1,0 +1,2135 @@
+{
+  "schema": "cfldp.case_study.passau.v1",
+  "provenance": {
+    "source": "OpenStreetMap via Overpass API (ODbL 1.0)",
+    "attribution": "© OpenStreetMap contributors (https://www.openstreetmap.org/copyright)",
+    "overpass_endpoint": "https://overpass-api.de/api/interpreter",
+    "extracted_utc": "2026-12-26T19:55:46+00:00",
+    "center": {
+      "name": "University of Passau",
+      "latitude": 48.5665,
+      "longitude": 13.4513
+    },
+    "p1_radius_km": 1.8,
+    "p2_radius_km": 2.8,
+    "calibration_note": "Coordinates come verbatim from OpenStreetMap. Demand weights (3..10), competitor attractiveness proxies (2.5..5.0), and 3-attribute format costs/levels are illustrative model proxies, not empirical sales or headcount."
+  },
+  "attributes": [
+    "Seating & Kitchen Capacity",
+    "Service & Menu Breadth",
+    "Price / Positioning"
+  ],
+  "params": {
+    "beta": 2.0,
+    "lambda": 0.15,
+    "theta": 0.5,
+    "budget": 8,
+    "epsilon": 0.05,
+    "distance_unit_km": 0.25
+  },
+  "example_selection": [
+    [
+      "s3",
+      2
+    ]
+  ],
+  "controlled_sites": [
+    {
+      "id": "s1",
+      "label": "Viet Spice (Innstr./Campus)",
+      "latitude": 48.56775,
+      "longitude": 13.45063,
+      "osm_ref": "node/12839558397"
+    },
+    {
+      "id": "s2",
+      "label": "Innstr./Nikolakloster",
+      "latitude": 48.5701,
+      "longitude": 13.4563,
+      "osm_ref": "corridor_zone"
+    },
+    {
+      "id": "s3",
+      "label": "Spitalhof/Klinikum",
+      "latitude": 48.5656,
+      "longitude": 13.4455,
+      "osm_ref": "corridor_zone"
+    },
+    {
+      "id": "s4",
+      "label": "Neue Mitte/ZOB",
+      "latitude": 48.5728,
+      "longitude": 13.4555,
+      "osm_ref": "corridor_zone"
+    },
+    {
+      "id": "s5",
+      "label": "Bahnhofstr./Hbf",
+      "latitude": 48.5738,
+      "longitude": 13.4502,
+      "osm_ref": "corridor_zone"
+    },
+    {
+      "id": "s6",
+      "label": "Altstadt/Landratsamt",
+      "latitude": 48.5744,
+      "longitude": 13.4638,
+      "osm_ref": "corridor_zone"
+    }
+  ],
+  "competitor_facilities": [
+    {
+      "id": "k1",
+      "label": "Haiky",
+      "latitude": 48.573455,
+      "longitude": 13.456032,
+      "attractiveness": 2.5,
+      "osm_ref": "node/3559450335",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k2",
+      "label": "Jento",
+      "latitude": 48.574905,
+      "longitude": 13.458655,
+      "attractiveness": 4.0,
+      "osm_ref": "node/4754698156",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k3",
+      "label": "Jento Asia Imbiss",
+      "latitude": 48.572305,
+      "longitude": 13.45595,
+      "attractiveness": 2.5,
+      "osm_ref": "node/4244306397",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k4",
+      "label": "KOI Passau",
+      "latitude": 48.574418,
+      "longitude": 13.459242,
+      "attractiveness": 4.0,
+      "osm_ref": "node/4754698159",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k5",
+      "label": "Lecorner",
+      "latitude": 48.574996,
+      "longitude": 13.460684,
+      "attractiveness": 3.5,
+      "osm_ref": "node/292999975",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k6",
+      "label": "Shang Sushi & Grill",
+      "latitude": 48.574566,
+      "longitude": 13.451686,
+      "attractiveness": 4.5,
+      "osm_ref": "node/11921854673",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k7",
+      "label": "TD Viet. & Sushi",
+      "latitude": 48.574997,
+      "longitude": 13.469473,
+      "attractiveness": 4.0,
+      "osm_ref": "node/7926462278",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k8",
+      "label": "Pandaria",
+      "latitude": 48.57077,
+      "longitude": 13.432262,
+      "attractiveness": 3.5,
+      "osm_ref": "node/601051147",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k9",
+      "label": "Chandni",
+      "latitude": 48.574763,
+      "longitude": 13.470264,
+      "attractiveness": 3.5,
+      "osm_ref": "node/6355154851",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k10",
+      "label": "Maharaja",
+      "latitude": 48.575616,
+      "longitude": 13.459895,
+      "attractiveness": 3.5,
+      "osm_ref": "node/1640245069",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k11",
+      "label": "Shivalaya",
+      "latitude": 48.573798,
+      "longitude": 13.46054,
+      "attractiveness": 3.5,
+      "osm_ref": "node/2414013296",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k12",
+      "label": "Little Indian Box",
+      "latitude": 48.574199,
+      "longitude": 13.454088,
+      "attractiveness": 2.5,
+      "osm_ref": "node/1458164518",
+      "cuisine_group": "asian"
+    },
+    {
+      "id": "k13",
+      "label": "Mensa Uni Passau",
+      "latitude": 48.56761,
+      "longitude": 13.453052,
+      "attractiveness": 5.0,
+      "osm_ref": "node/7044254185",
+      "cuisine_group": "other_lunch"
+    },
+    {
+      "id": "k14",
+      "label": "Padu (Innstr.)",
+      "latitude": 48.56958,
+      "longitude": 13.454798,
+      "attractiveness": 3.5,
+      "osm_ref": "node/294243055",
+      "cuisine_group": "other_lunch"
+    },
+    {
+      "id": "k15",
+      "label": "Akropolis Athen",
+      "latitude": 48.567011,
+      "longitude": 13.448948,
+      "attractiveness": 3.0,
+      "osm_ref": "way/797605530",
+      "cuisine_group": "other_lunch"
+    },
+    {
+      "id": "k16",
+      "label": "Pizzabert",
+      "latitude": 48.571383,
+      "longitude": 13.451914,
+      "attractiveness": 2.5,
+      "osm_ref": "node/4753600444",
+      "cuisine_group": "other_lunch"
+    },
+    {
+      "id": "k17",
+      "label": "Dario Grillhaus",
+      "latitude": 48.571795,
+      "longitude": 13.449548,
+      "attractiveness": 2.5,
+      "osm_ref": "node/11880791554",
+      "cuisine_group": "other_lunch"
+    },
+    {
+      "id": "k18",
+      "label": "ZOB Doener",
+      "latitude": 48.572287,
+      "longitude": 13.455874,
+      "attractiveness": 2.5,
+      "osm_ref": "node/4244306396",
+      "cuisine_group": "other_lunch"
+    },
+    {
+      "id": "k19",
+      "label": "Hans im Glueck",
+      "latitude": 48.573591,
+      "longitude": 13.456808,
+      "attractiveness": 4.0,
+      "osm_ref": "node/7043918885",
+      "cuisine_group": "other_lunch"
+    },
+    {
+      "id": "k20",
+      "label": "L'Osteria",
+      "latitude": 48.574543,
+      "longitude": 13.452646,
+      "attractiveness": 4.0,
+      "osm_ref": "node/11921854678",
+      "cuisine_group": "other_lunch"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": 1,
+      "label": "Compact Bistro / Core / Value",
+      "levels": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Casual Dining / Broad / Value",
+      "levels": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Full-Service / Broad / Mid-Price",
+      "levels": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": 4,
+      "label": "High-Cap Dining / Broad / Mid-Price",
+      "levels": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Flagship / Specialty / Premium",
+      "levels": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Signature Flagship / Full / Premium",
+      "levels": [
+        3,
+        3,
+        3
+      ]
+    }
+  ],
+  "p1_starter": {
+    "id": "starter",
+    "customer_count": 87,
+    "uni_count": 17,
+    "company_office_count": 70,
+    "total_weight": 384,
+    "customers": [
+      {
+        "id": "c1",
+        "label": "Fakultät für Informatik und Mathematik",
+        "latitude": 48.566659,
+        "longitude": 13.451552,
+        "weight": 8,
+        "category": "university",
+        "osm_ref": "way/22959397"
+      },
+      {
+        "id": "c2",
+        "label": "Zentrum für Medien und Kommunikation",
+        "latitude": 48.566911,
+        "longitude": 13.452337,
+        "weight": 6,
+        "category": "university",
+        "osm_ref": "way/188748831"
+      },
+      {
+        "id": "c3",
+        "label": "Juridicum",
+        "latitude": 48.566976,
+        "longitude": 13.450155,
+        "weight": 8,
+        "category": "university",
+        "osm_ref": "way/23823337"
+      },
+      {
+        "id": "c4",
+        "label": "Betriebstechnik",
+        "latitude": 48.567348,
+        "longitude": 13.45063,
+        "weight": 4,
+        "category": "university",
+        "osm_ref": "way/25031280"
+      },
+      {
+        "id": "c5",
+        "label": "Kunsterziehung",
+        "latitude": 48.567528,
+        "longitude": 13.451151,
+        "weight": 4,
+        "category": "university",
+        "osm_ref": "way/25031281"
+      },
+      {
+        "id": "c6",
+        "label": "IT-Zentrum",
+        "latitude": 48.565733,
+        "longitude": 13.450105,
+        "weight": 7,
+        "category": "university",
+        "osm_ref": "relation/34213"
+      },
+      {
+        "id": "c7",
+        "label": "Verwaltung",
+        "latitude": 48.566537,
+        "longitude": 13.449612,
+        "weight": 5,
+        "category": "university",
+        "osm_ref": "way/23823334"
+      },
+      {
+        "id": "c8",
+        "label": "Audimax",
+        "latitude": 48.567643,
+        "longitude": 13.451962,
+        "weight": 9,
+        "category": "university",
+        "osm_ref": "way/8106971"
+      },
+      {
+        "id": "c9",
+        "label": "Studierendenhaus",
+        "latitude": 48.567552,
+        "longitude": 13.452998,
+        "weight": 7,
+        "category": "university",
+        "osm_ref": "way/8107030"
+      },
+      {
+        "id": "c10",
+        "label": "Zentralbibliothek",
+        "latitude": 48.568083,
+        "longitude": 13.453127,
+        "weight": 8,
+        "category": "university",
+        "osm_ref": "way/8107033"
+      },
+      {
+        "id": "c11",
+        "label": "Wirtschaftswissenschaften",
+        "latitude": 48.568786,
+        "longitude": 13.454481,
+        "weight": 9,
+        "category": "university",
+        "osm_ref": "way/25031284"
+      },
+      {
+        "id": "c12",
+        "label": "Philosophicum",
+        "latitude": 48.569431,
+        "longitude": 13.456072,
+        "weight": 9,
+        "category": "university",
+        "osm_ref": "way/8107032"
+      },
+      {
+        "id": "c13",
+        "label": "Nikolakloster",
+        "latitude": 48.570559,
+        "longitude": 13.456934,
+        "weight": 8,
+        "category": "university",
+        "osm_ref": "relation/15228"
+      },
+      {
+        "id": "c14",
+        "label": "Innsteg-Aula",
+        "latitude": 48.570092,
+        "longitude": 13.457854,
+        "weight": 6,
+        "category": "university",
+        "osm_ref": "way/8106960"
+      },
+      {
+        "id": "c15",
+        "label": "HK16",
+        "latitude": 48.572362,
+        "longitude": 13.45468,
+        "weight": 5,
+        "category": "university",
+        "osm_ref": "node/13299731648"
+      },
+      {
+        "id": "c16",
+        "label": "HK14",
+        "latitude": 48.572495,
+        "longitude": 13.454813,
+        "weight": 5,
+        "category": "university",
+        "osm_ref": "node/13299731649"
+      },
+      {
+        "id": "c17",
+        "label": "Uni Passau Institutsgebäude",
+        "latitude": 48.57233,
+        "longitude": 13.461261,
+        "weight": 5,
+        "category": "university",
+        "osm_ref": "way/377521529"
+      },
+      {
+        "id": "c18",
+        "label": "Bezirkskrankenhaus Passau",
+        "latitude": 48.566612,
+        "longitude": 13.447075,
+        "weight": 6,
+        "category": "hospital",
+        "osm_ref": "way/248978536"
+      },
+      {
+        "id": "c19",
+        "label": "Kinderklinik Dritter Orden",
+        "latitude": 48.566087,
+        "longitude": 13.446134,
+        "weight": 7,
+        "category": "hospital",
+        "osm_ref": "way/85031601"
+      },
+      {
+        "id": "c20",
+        "label": "Klinikum Passau - Hellge Klinik",
+        "latitude": 48.569841,
+        "longitude": 13.447616,
+        "weight": 6,
+        "category": "hospital",
+        "osm_ref": "way/153092427"
+      },
+      {
+        "id": "c21",
+        "label": "Klinikum Passau",
+        "latitude": 48.565021,
+        "longitude": 13.444818,
+        "weight": 10,
+        "category": "hospital",
+        "osm_ref": "way/85031599"
+      },
+      {
+        "id": "c22",
+        "label": "Innkubator",
+        "latitude": 48.563523,
+        "longitude": 13.445748,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/927300895"
+      },
+      {
+        "id": "c23",
+        "label": "DiLab: Didaktisches Labor (Universität.",
+        "latitude": 48.570034,
+        "longitude": 13.456686,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/5377647888"
+      },
+      {
+        "id": "c24",
+        "label": "Kanzlei Bernd Zauner Rechtsanwalt & Ste.",
+        "latitude": 48.571931,
+        "longitude": 13.451084,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/12345844500"
+      },
+      {
+        "id": "c25",
+        "label": "Zurich Versicherung Geschäftsstelle Mar.",
+        "latitude": 48.571899,
+        "longitude": 13.452492,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3531014526"
+      },
+      {
+        "id": "c26",
+        "label": "minnosphere",
+        "latitude": 48.571858,
+        "longitude": 13.453152,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "node/333688151"
+      },
+      {
+        "id": "c27",
+        "label": "etcetera",
+        "latitude": 48.571854,
+        "longitude": 13.453214,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3531014527"
+      },
+      {
+        "id": "c28",
+        "label": "msg systems ag",
+        "latitude": 48.571847,
+        "longitude": 13.453408,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "node/2821762571"
+      },
+      {
+        "id": "c29",
+        "label": "IHK Niederbayern",
+        "latitude": 48.57172,
+        "longitude": 13.447605,
+        "weight": 6,
+        "category": "company_office",
+        "osm_ref": "way/135268396"
+      },
+      {
+        "id": "c30",
+        "label": "DAP GmbH",
+        "latitude": 48.572052,
+        "longitude": 13.454361,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/403308848"
+      },
+      {
+        "id": "c31",
+        "label": "Binder & Partner",
+        "latitude": 48.572009,
+        "longitude": 13.45512,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/11571061813"
+      },
+      {
+        "id": "c32",
+        "label": "Taxi Passau 24/7",
+        "latitude": 48.572806,
+        "longitude": 13.452105,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2505218495"
+      },
+      {
+        "id": "c33",
+        "label": "Finanzamt Passau",
+        "latitude": 48.57082,
+        "longitude": 13.458421,
+        "weight": 7,
+        "category": "company_office",
+        "osm_ref": "relation/1260102"
+      },
+      {
+        "id": "c34",
+        "label": "SiWe",
+        "latitude": 48.562257,
+        "longitude": 13.44401,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4081134905"
+      },
+      {
+        "id": "c35",
+        "label": "Dr. Kittl & Partner mbB Steuerberatungs.",
+        "latitude": 48.572786,
+        "longitude": 13.45406,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/14385996837"
+      },
+      {
+        "id": "c36",
+        "label": "NETPROFIT",
+        "latitude": 48.571941,
+        "longitude": 13.456813,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2414013300"
+      },
+      {
+        "id": "c37",
+        "label": "KWADRAT Werbeagentur",
+        "latitude": 48.57197,
+        "longitude": 13.456779,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4749129087"
+      },
+      {
+        "id": "c38",
+        "label": "KWADRAT Kommunikationsberatung",
+        "latitude": 48.571993,
+        "longitude": 13.456754,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4749131800"
+      },
+      {
+        "id": "c39",
+        "label": "Versicherungskammer Bayern",
+        "latitude": 48.571399,
+        "longitude": 13.457921,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/1156471683"
+      },
+      {
+        "id": "c40",
+        "label": "Radlsbeck Steuerberater",
+        "latitude": 48.573102,
+        "longitude": 13.453059,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3531018902"
+      },
+      {
+        "id": "c41",
+        "label": "Techniker Krankenkasse",
+        "latitude": 48.572328,
+        "longitude": 13.456359,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/7992701556"
+      },
+      {
+        "id": "c42",
+        "label": "Donau Treuhand",
+        "latitude": 48.57292,
+        "longitude": 13.454807,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4056629357"
+      },
+      {
+        "id": "c43",
+        "label": "Agentur für Arbeit",
+        "latitude": 48.571162,
+        "longitude": 13.458857,
+        "weight": 7,
+        "category": "company_office",
+        "osm_ref": "way/84223126"
+      },
+      {
+        "id": "c44",
+        "label": "Allianz",
+        "latitude": 48.567333,
+        "longitude": 13.440467,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4753742966"
+      },
+      {
+        "id": "c45",
+        "label": "Wüstenrot",
+        "latitude": 48.571869,
+        "longitude": 13.458648,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3519107942"
+      },
+      {
+        "id": "c46",
+        "label": "Rechtsanwaltskanzlei Wolf Peter Keilwer.",
+        "latitude": 48.572904,
+        "longitude": 13.457208,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3519594959"
+      },
+      {
+        "id": "c47",
+        "label": "IT-Servicezentrum der bay. Justiz Ausse.",
+        "latitude": 48.574102,
+        "longitude": 13.448366,
+        "weight": 5,
+        "category": "company_office",
+        "osm_ref": "node/14255582266"
+      },
+      {
+        "id": "c48",
+        "label": "Anwälte in Bürogemeinschaft Menth & Wis.",
+        "latitude": 48.573164,
+        "longitude": 13.45775,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3519594945"
+      },
+      {
+        "id": "c49",
+        "label": "MINZGRÜN",
+        "latitude": 48.574049,
+        "longitude": 13.447198,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/6960311260"
+      },
+      {
+        "id": "c50",
+        "label": "AOK Bayern",
+        "latitude": 48.567163,
+        "longitude": 13.438953,
+        "weight": 6,
+        "category": "company_office",
+        "osm_ref": "way/144017376"
+      },
+      {
+        "id": "c51",
+        "label": "INN.KUBATOR Gründerzentrum Passau - par.",
+        "latitude": 48.574497,
+        "longitude": 13.455167,
+        "weight": 5,
+        "category": "company_office",
+        "osm_ref": "node/6850836167"
+      },
+      {
+        "id": "c52",
+        "label": "Donau-Center",
+        "latitude": 48.574338,
+        "longitude": 13.456264,
+        "weight": 7,
+        "category": "company_office",
+        "osm_ref": "way/96492566"
+      },
+      {
+        "id": "c53",
+        "label": "Staatliches Bauamt Passau",
+        "latitude": 48.575178,
+        "longitude": 13.455051,
+        "weight": 5,
+        "category": "company_office",
+        "osm_ref": "way/99701081"
+      },
+      {
+        "id": "c54",
+        "label": "Klessinger",
+        "latitude": 48.57285,
+        "longitude": 13.461094,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/137897755"
+      },
+      {
+        "id": "c55",
+        "label": "Immobilien TerraPlan",
+        "latitude": 48.575057,
+        "longitude": 13.456051,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/297616862"
+      },
+      {
+        "id": "c56",
+        "label": "Physiotherapeut Manuel Kral",
+        "latitude": 48.571172,
+        "longitude": 13.439418,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/11886481622"
+      },
+      {
+        "id": "c57",
+        "label": "Schanzlturm",
+        "latitude": 48.575074,
+        "longitude": 13.456118,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/101516588"
+      },
+      {
+        "id": "c58",
+        "label": "Popp Immobilien",
+        "latitude": 48.574001,
+        "longitude": 13.460384,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3520301024"
+      },
+      {
+        "id": "c59",
+        "label": "SEO Bavaria | Webdesign, E-Commerce SEO.",
+        "latitude": 48.575328,
+        "longitude": 13.457054,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/12180336457"
+      },
+      {
+        "id": "c60",
+        "label": "Bündnis 90 die Grünen",
+        "latitude": 48.573942,
+        "longitude": 13.460546,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2414013308"
+      },
+      {
+        "id": "c61",
+        "label": "Barmenia Versicherung",
+        "latitude": 48.575399,
+        "longitude": 13.456926,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/11676233777"
+      },
+      {
+        "id": "c62",
+        "label": "Knaus Architektur GmbH",
+        "latitude": 48.572831,
+        "longitude": 13.462461,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/128680037"
+      },
+      {
+        "id": "c63",
+        "label": "gipfelstolz",
+        "latitude": 48.573358,
+        "longitude": 13.461734,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2414013312"
+      },
+      {
+        "id": "c64",
+        "label": "Marina Leebmann",
+        "latitude": 48.573394,
+        "longitude": 13.46177,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2414013297"
+      },
+      {
+        "id": "c65",
+        "label": "Menth, Dersch & Kollegen",
+        "latitude": 48.573418,
+        "longitude": 13.461789,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2414013302"
+      },
+      {
+        "id": "c66",
+        "label": "BR Korrespondentenbüro",
+        "latitude": 48.574277,
+        "longitude": 13.461205,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3007019624"
+      },
+      {
+        "id": "c67",
+        "label": "Kanzlei Haubner Schank",
+        "latitude": 48.573237,
+        "longitude": 13.462843,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4753226321"
+      },
+      {
+        "id": "c68",
+        "label": "Claus Schönleber",
+        "latitude": 48.574171,
+        "longitude": 13.461646,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4757668894"
+      },
+      {
+        "id": "c69",
+        "label": "Rechtsanwalt Johann Urlbauer",
+        "latitude": 48.575286,
+        "longitude": 13.459756,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2413642567"
+      },
+      {
+        "id": "c70",
+        "label": "Werbetechnik Utsch",
+        "latitude": 48.5736,
+        "longitude": 13.462896,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3521664710"
+      },
+      {
+        "id": "c71",
+        "label": "B&B Hotel Passau Süd",
+        "latitude": 48.565238,
+        "longitude": 13.435565,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/89863885"
+      },
+      {
+        "id": "c72",
+        "label": "Die Linke Kreisverband Passau",
+        "latitude": 48.570994,
+        "longitude": 13.436676,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/13302765874"
+      },
+      {
+        "id": "c73",
+        "label": "Stadt Land Leben GbR",
+        "latitude": 48.573624,
+        "longitude": 13.46333,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4501233692"
+      },
+      {
+        "id": "c74",
+        "label": "Rechtsanwalt Michael Hackauf",
+        "latitude": 48.575628,
+        "longitude": 13.459706,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2413642568"
+      },
+      {
+        "id": "c75",
+        "label": "Steuerberater Andreas Wollinger",
+        "latitude": 48.575644,
+        "longitude": 13.45972,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2413642574"
+      },
+      {
+        "id": "c76",
+        "label": "Integrierte Leitstelle Passau",
+        "latitude": 48.565821,
+        "longitude": 13.435017,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/145348793"
+      },
+      {
+        "id": "c77",
+        "label": "Ratis",
+        "latitude": 48.571424,
+        "longitude": 13.465917,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/5100436224"
+      },
+      {
+        "id": "c78",
+        "label": "Starhemberghof",
+        "latitude": 48.574539,
+        "longitude": 13.462829,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/223051521"
+      },
+      {
+        "id": "c79",
+        "label": "DATAC AG",
+        "latitude": 48.577778,
+        "longitude": 13.453426,
+        "weight": 5,
+        "category": "company_office",
+        "osm_ref": "way/168924402"
+      },
+      {
+        "id": "c80",
+        "label": "Bahnservie Ostbayern GmbH",
+        "latitude": 48.572743,
+        "longitude": 13.436938,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "node/13713605075"
+      },
+      {
+        "id": "c81",
+        "label": "Debeka Servicebüro Passau-Mariahilf",
+        "latitude": 48.56671,
+        "longitude": 13.468655,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/12165595809"
+      },
+      {
+        "id": "c82",
+        "label": "Landratsamt Passau",
+        "latitude": 48.574986,
+        "longitude": 13.464601,
+        "weight": 8,
+        "category": "company_office",
+        "osm_ref": "way/223051472"
+      },
+      {
+        "id": "c83",
+        "label": "Bischöfliches Jugendamt",
+        "latitude": 48.5738,
+        "longitude": 13.466785,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/7012157229"
+      },
+      {
+        "id": "c84",
+        "label": "One Data GmbH",
+        "latitude": 48.570516,
+        "longitude": 13.470786,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "node/5247082802"
+      },
+      {
+        "id": "c85",
+        "label": "Engel & Völkers",
+        "latitude": 48.574371,
+        "longitude": 13.468017,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3520831497"
+      },
+      {
+        "id": "c86",
+        "label": "DEZ Dreiflüsse-Einkaufszentrum",
+        "latitude": 48.563893,
+        "longitude": 13.430603,
+        "weight": 6,
+        "category": "company_office",
+        "osm_ref": "way/842250028"
+      },
+      {
+        "id": "c87",
+        "label": "DEKRA",
+        "latitude": 48.570974,
+        "longitude": 13.429202,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/1249253029"
+      }
+    ]
+  },
+  "p2_wide": {
+    "id": "demo41",
+    "customer_count": 99,
+    "uni_count": 17,
+    "company_office_count": 82,
+    "total_weight": 421,
+    "customers": [
+      {
+        "id": "c1",
+        "label": "Fakultät für Informatik und Mathematik",
+        "latitude": 48.566659,
+        "longitude": 13.451552,
+        "weight": 8,
+        "category": "university",
+        "osm_ref": "way/22959397"
+      },
+      {
+        "id": "c2",
+        "label": "Zentrum für Medien und Kommunikation",
+        "latitude": 48.566911,
+        "longitude": 13.452337,
+        "weight": 6,
+        "category": "university",
+        "osm_ref": "way/188748831"
+      },
+      {
+        "id": "c3",
+        "label": "Juridicum",
+        "latitude": 48.566976,
+        "longitude": 13.450155,
+        "weight": 8,
+        "category": "university",
+        "osm_ref": "way/23823337"
+      },
+      {
+        "id": "c4",
+        "label": "Betriebstechnik",
+        "latitude": 48.567348,
+        "longitude": 13.45063,
+        "weight": 4,
+        "category": "university",
+        "osm_ref": "way/25031280"
+      },
+      {
+        "id": "c5",
+        "label": "Kunsterziehung",
+        "latitude": 48.567528,
+        "longitude": 13.451151,
+        "weight": 4,
+        "category": "university",
+        "osm_ref": "way/25031281"
+      },
+      {
+        "id": "c6",
+        "label": "IT-Zentrum",
+        "latitude": 48.565733,
+        "longitude": 13.450105,
+        "weight": 7,
+        "category": "university",
+        "osm_ref": "relation/34213"
+      },
+      {
+        "id": "c7",
+        "label": "Verwaltung",
+        "latitude": 48.566537,
+        "longitude": 13.449612,
+        "weight": 5,
+        "category": "university",
+        "osm_ref": "way/23823334"
+      },
+      {
+        "id": "c8",
+        "label": "Audimax",
+        "latitude": 48.567643,
+        "longitude": 13.451962,
+        "weight": 9,
+        "category": "university",
+        "osm_ref": "way/8106971"
+      },
+      {
+        "id": "c9",
+        "label": "Studierendenhaus",
+        "latitude": 48.567552,
+        "longitude": 13.452998,
+        "weight": 7,
+        "category": "university",
+        "osm_ref": "way/8107030"
+      },
+      {
+        "id": "c10",
+        "label": "Zentralbibliothek",
+        "latitude": 48.568083,
+        "longitude": 13.453127,
+        "weight": 8,
+        "category": "university",
+        "osm_ref": "way/8107033"
+      },
+      {
+        "id": "c11",
+        "label": "Wirtschaftswissenschaften",
+        "latitude": 48.568786,
+        "longitude": 13.454481,
+        "weight": 9,
+        "category": "university",
+        "osm_ref": "way/25031284"
+      },
+      {
+        "id": "c12",
+        "label": "Philosophicum",
+        "latitude": 48.569431,
+        "longitude": 13.456072,
+        "weight": 9,
+        "category": "university",
+        "osm_ref": "way/8107032"
+      },
+      {
+        "id": "c13",
+        "label": "Nikolakloster",
+        "latitude": 48.570559,
+        "longitude": 13.456934,
+        "weight": 8,
+        "category": "university",
+        "osm_ref": "relation/15228"
+      },
+      {
+        "id": "c14",
+        "label": "Innsteg-Aula",
+        "latitude": 48.570092,
+        "longitude": 13.457854,
+        "weight": 6,
+        "category": "university",
+        "osm_ref": "way/8106960"
+      },
+      {
+        "id": "c15",
+        "label": "HK16",
+        "latitude": 48.572362,
+        "longitude": 13.45468,
+        "weight": 5,
+        "category": "university",
+        "osm_ref": "node/13299731648"
+      },
+      {
+        "id": "c16",
+        "label": "HK14",
+        "latitude": 48.572495,
+        "longitude": 13.454813,
+        "weight": 5,
+        "category": "university",
+        "osm_ref": "node/13299731649"
+      },
+      {
+        "id": "c17",
+        "label": "Uni Passau Institutsgebäude",
+        "latitude": 48.57233,
+        "longitude": 13.461261,
+        "weight": 5,
+        "category": "university",
+        "osm_ref": "way/377521529"
+      },
+      {
+        "id": "c18",
+        "label": "Bezirkskrankenhaus Passau",
+        "latitude": 48.566612,
+        "longitude": 13.447075,
+        "weight": 6,
+        "category": "hospital",
+        "osm_ref": "way/248978536"
+      },
+      {
+        "id": "c19",
+        "label": "Kinderklinik Dritter Orden",
+        "latitude": 48.566087,
+        "longitude": 13.446134,
+        "weight": 7,
+        "category": "hospital",
+        "osm_ref": "way/85031601"
+      },
+      {
+        "id": "c20",
+        "label": "Klinikum Passau - Hellge Klinik",
+        "latitude": 48.569841,
+        "longitude": 13.447616,
+        "weight": 6,
+        "category": "hospital",
+        "osm_ref": "way/153092427"
+      },
+      {
+        "id": "c21",
+        "label": "Klinikum Passau",
+        "latitude": 48.565021,
+        "longitude": 13.444818,
+        "weight": 10,
+        "category": "hospital",
+        "osm_ref": "way/85031599"
+      },
+      {
+        "id": "c22",
+        "label": "Innkubator",
+        "latitude": 48.563523,
+        "longitude": 13.445748,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/927300895"
+      },
+      {
+        "id": "c23",
+        "label": "DiLab: Didaktisches Labor (Universität.",
+        "latitude": 48.570034,
+        "longitude": 13.456686,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/5377647888"
+      },
+      {
+        "id": "c24",
+        "label": "Kanzlei Bernd Zauner Rechtsanwalt & Ste.",
+        "latitude": 48.571931,
+        "longitude": 13.451084,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/12345844500"
+      },
+      {
+        "id": "c25",
+        "label": "Zurich Versicherung Geschäftsstelle Mar.",
+        "latitude": 48.571899,
+        "longitude": 13.452492,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3531014526"
+      },
+      {
+        "id": "c26",
+        "label": "minnosphere",
+        "latitude": 48.571858,
+        "longitude": 13.453152,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "node/333688151"
+      },
+      {
+        "id": "c27",
+        "label": "etcetera",
+        "latitude": 48.571854,
+        "longitude": 13.453214,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3531014527"
+      },
+      {
+        "id": "c28",
+        "label": "msg systems ag",
+        "latitude": 48.571847,
+        "longitude": 13.453408,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "node/2821762571"
+      },
+      {
+        "id": "c29",
+        "label": "IHK Niederbayern",
+        "latitude": 48.57172,
+        "longitude": 13.447605,
+        "weight": 6,
+        "category": "company_office",
+        "osm_ref": "way/135268396"
+      },
+      {
+        "id": "c30",
+        "label": "DAP GmbH",
+        "latitude": 48.572052,
+        "longitude": 13.454361,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/403308848"
+      },
+      {
+        "id": "c31",
+        "label": "Binder & Partner",
+        "latitude": 48.572009,
+        "longitude": 13.45512,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/11571061813"
+      },
+      {
+        "id": "c32",
+        "label": "Taxi Passau 24/7",
+        "latitude": 48.572806,
+        "longitude": 13.452105,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2505218495"
+      },
+      {
+        "id": "c33",
+        "label": "Finanzamt Passau",
+        "latitude": 48.57082,
+        "longitude": 13.458421,
+        "weight": 7,
+        "category": "company_office",
+        "osm_ref": "relation/1260102"
+      },
+      {
+        "id": "c34",
+        "label": "SiWe",
+        "latitude": 48.562257,
+        "longitude": 13.44401,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4081134905"
+      },
+      {
+        "id": "c35",
+        "label": "Dr. Kittl & Partner mbB Steuerberatungs.",
+        "latitude": 48.572786,
+        "longitude": 13.45406,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/14385996837"
+      },
+      {
+        "id": "c36",
+        "label": "NETPROFIT",
+        "latitude": 48.571941,
+        "longitude": 13.456813,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2414013300"
+      },
+      {
+        "id": "c37",
+        "label": "KWADRAT Werbeagentur",
+        "latitude": 48.57197,
+        "longitude": 13.456779,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4749129087"
+      },
+      {
+        "id": "c38",
+        "label": "KWADRAT Kommunikationsberatung",
+        "latitude": 48.571993,
+        "longitude": 13.456754,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4749131800"
+      },
+      {
+        "id": "c39",
+        "label": "Versicherungskammer Bayern",
+        "latitude": 48.571399,
+        "longitude": 13.457921,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/1156471683"
+      },
+      {
+        "id": "c40",
+        "label": "Radlsbeck Steuerberater",
+        "latitude": 48.573102,
+        "longitude": 13.453059,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3531018902"
+      },
+      {
+        "id": "c41",
+        "label": "Techniker Krankenkasse",
+        "latitude": 48.572328,
+        "longitude": 13.456359,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/7992701556"
+      },
+      {
+        "id": "c42",
+        "label": "Donau Treuhand",
+        "latitude": 48.57292,
+        "longitude": 13.454807,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4056629357"
+      },
+      {
+        "id": "c43",
+        "label": "Agentur für Arbeit",
+        "latitude": 48.571162,
+        "longitude": 13.458857,
+        "weight": 7,
+        "category": "company_office",
+        "osm_ref": "way/84223126"
+      },
+      {
+        "id": "c44",
+        "label": "Allianz",
+        "latitude": 48.567333,
+        "longitude": 13.440467,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4753742966"
+      },
+      {
+        "id": "c45",
+        "label": "Wüstenrot",
+        "latitude": 48.571869,
+        "longitude": 13.458648,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3519107942"
+      },
+      {
+        "id": "c46",
+        "label": "Rechtsanwaltskanzlei Wolf Peter Keilwer.",
+        "latitude": 48.572904,
+        "longitude": 13.457208,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3519594959"
+      },
+      {
+        "id": "c47",
+        "label": "IT-Servicezentrum der bay. Justiz Ausse.",
+        "latitude": 48.574102,
+        "longitude": 13.448366,
+        "weight": 5,
+        "category": "company_office",
+        "osm_ref": "node/14255582266"
+      },
+      {
+        "id": "c48",
+        "label": "Anwälte in Bürogemeinschaft Menth & Wis.",
+        "latitude": 48.573164,
+        "longitude": 13.45775,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3519594945"
+      },
+      {
+        "id": "c49",
+        "label": "MINZGRÜN",
+        "latitude": 48.574049,
+        "longitude": 13.447198,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/6960311260"
+      },
+      {
+        "id": "c50",
+        "label": "AOK Bayern",
+        "latitude": 48.567163,
+        "longitude": 13.438953,
+        "weight": 6,
+        "category": "company_office",
+        "osm_ref": "way/144017376"
+      },
+      {
+        "id": "c51",
+        "label": "INN.KUBATOR Gründerzentrum Passau - par.",
+        "latitude": 48.574497,
+        "longitude": 13.455167,
+        "weight": 5,
+        "category": "company_office",
+        "osm_ref": "node/6850836167"
+      },
+      {
+        "id": "c52",
+        "label": "Donau-Center",
+        "latitude": 48.574338,
+        "longitude": 13.456264,
+        "weight": 7,
+        "category": "company_office",
+        "osm_ref": "way/96492566"
+      },
+      {
+        "id": "c53",
+        "label": "Staatliches Bauamt Passau",
+        "latitude": 48.575178,
+        "longitude": 13.455051,
+        "weight": 5,
+        "category": "company_office",
+        "osm_ref": "way/99701081"
+      },
+      {
+        "id": "c54",
+        "label": "Klessinger",
+        "latitude": 48.57285,
+        "longitude": 13.461094,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/137897755"
+      },
+      {
+        "id": "c55",
+        "label": "Immobilien TerraPlan",
+        "latitude": 48.575057,
+        "longitude": 13.456051,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/297616862"
+      },
+      {
+        "id": "c56",
+        "label": "Physiotherapeut Manuel Kral",
+        "latitude": 48.571172,
+        "longitude": 13.439418,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/11886481622"
+      },
+      {
+        "id": "c57",
+        "label": "Schanzlturm",
+        "latitude": 48.575074,
+        "longitude": 13.456118,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/101516588"
+      },
+      {
+        "id": "c58",
+        "label": "Popp Immobilien",
+        "latitude": 48.574001,
+        "longitude": 13.460384,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3520301024"
+      },
+      {
+        "id": "c59",
+        "label": "SEO Bavaria | Webdesign, E-Commerce SEO.",
+        "latitude": 48.575328,
+        "longitude": 13.457054,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/12180336457"
+      },
+      {
+        "id": "c60",
+        "label": "Bündnis 90 die Grünen",
+        "latitude": 48.573942,
+        "longitude": 13.460546,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2414013308"
+      },
+      {
+        "id": "c61",
+        "label": "Barmenia Versicherung",
+        "latitude": 48.575399,
+        "longitude": 13.456926,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/11676233777"
+      },
+      {
+        "id": "c62",
+        "label": "Knaus Architektur GmbH",
+        "latitude": 48.572831,
+        "longitude": 13.462461,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/128680037"
+      },
+      {
+        "id": "c63",
+        "label": "gipfelstolz",
+        "latitude": 48.573358,
+        "longitude": 13.461734,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2414013312"
+      },
+      {
+        "id": "c64",
+        "label": "Marina Leebmann",
+        "latitude": 48.573394,
+        "longitude": 13.46177,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2414013297"
+      },
+      {
+        "id": "c65",
+        "label": "Menth, Dersch & Kollegen",
+        "latitude": 48.573418,
+        "longitude": 13.461789,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2414013302"
+      },
+      {
+        "id": "c66",
+        "label": "BR Korrespondentenbüro",
+        "latitude": 48.574277,
+        "longitude": 13.461205,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3007019624"
+      },
+      {
+        "id": "c67",
+        "label": "Kanzlei Haubner Schank",
+        "latitude": 48.573237,
+        "longitude": 13.462843,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4753226321"
+      },
+      {
+        "id": "c68",
+        "label": "Claus Schönleber",
+        "latitude": 48.574171,
+        "longitude": 13.461646,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4757668894"
+      },
+      {
+        "id": "c69",
+        "label": "Rechtsanwalt Johann Urlbauer",
+        "latitude": 48.575286,
+        "longitude": 13.459756,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2413642567"
+      },
+      {
+        "id": "c70",
+        "label": "Werbetechnik Utsch",
+        "latitude": 48.5736,
+        "longitude": 13.462896,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3521664710"
+      },
+      {
+        "id": "c71",
+        "label": "B&B Hotel Passau Süd",
+        "latitude": 48.565238,
+        "longitude": 13.435565,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/89863885"
+      },
+      {
+        "id": "c72",
+        "label": "Die Linke Kreisverband Passau",
+        "latitude": 48.570994,
+        "longitude": 13.436676,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/13302765874"
+      },
+      {
+        "id": "c73",
+        "label": "Stadt Land Leben GbR",
+        "latitude": 48.573624,
+        "longitude": 13.46333,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/4501233692"
+      },
+      {
+        "id": "c74",
+        "label": "Rechtsanwalt Michael Hackauf",
+        "latitude": 48.575628,
+        "longitude": 13.459706,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2413642568"
+      },
+      {
+        "id": "c75",
+        "label": "Steuerberater Andreas Wollinger",
+        "latitude": 48.575644,
+        "longitude": 13.45972,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/2413642574"
+      },
+      {
+        "id": "c76",
+        "label": "Integrierte Leitstelle Passau",
+        "latitude": 48.565821,
+        "longitude": 13.435017,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/145348793"
+      },
+      {
+        "id": "c77",
+        "label": "Ratis",
+        "latitude": 48.571424,
+        "longitude": 13.465917,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/5100436224"
+      },
+      {
+        "id": "c78",
+        "label": "Starhemberghof",
+        "latitude": 48.574539,
+        "longitude": 13.462829,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "way/223051521"
+      },
+      {
+        "id": "c79",
+        "label": "DATAC AG",
+        "latitude": 48.577778,
+        "longitude": 13.453426,
+        "weight": 5,
+        "category": "company_office",
+        "osm_ref": "way/168924402"
+      },
+      {
+        "id": "c80",
+        "label": "Bahnservie Ostbayern GmbH",
+        "latitude": 48.572743,
+        "longitude": 13.436938,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "node/13713605075"
+      },
+      {
+        "id": "c81",
+        "label": "Debeka Servicebüro Passau-Mariahilf",
+        "latitude": 48.56671,
+        "longitude": 13.468655,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/12165595809"
+      },
+      {
+        "id": "c82",
+        "label": "Landratsamt Passau",
+        "latitude": 48.574986,
+        "longitude": 13.464601,
+        "weight": 8,
+        "category": "company_office",
+        "osm_ref": "way/223051472"
+      },
+      {
+        "id": "c83",
+        "label": "Bischöfliches Jugendamt",
+        "latitude": 48.5738,
+        "longitude": 13.466785,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/7012157229"
+      },
+      {
+        "id": "c84",
+        "label": "One Data GmbH",
+        "latitude": 48.570516,
+        "longitude": 13.470786,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "node/5247082802"
+      },
+      {
+        "id": "c85",
+        "label": "Engel & Völkers",
+        "latitude": 48.574371,
+        "longitude": 13.468017,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/3520831497"
+      },
+      {
+        "id": "c86",
+        "label": "DEZ Dreiflüsse-Einkaufszentrum",
+        "latitude": 48.563893,
+        "longitude": 13.430603,
+        "weight": 6,
+        "category": "company_office",
+        "osm_ref": "way/842250028"
+      },
+      {
+        "id": "c87",
+        "label": "DEKRA",
+        "latitude": 48.570974,
+        "longitude": 13.429202,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/1249253029"
+      },
+      {
+        "id": "c88",
+        "label": "PAWO Center",
+        "latitude": 48.570652,
+        "longitude": 13.423331,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/316703130"
+      },
+      {
+        "id": "c89",
+        "label": "NORMA",
+        "latitude": 48.583368,
+        "longitude": 13.436147,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/116936649"
+      },
+      {
+        "id": "c90",
+        "label": "Weißbräu Andorfer",
+        "latitude": 48.586563,
+        "longitude": 13.453163,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/130732355"
+      },
+      {
+        "id": "c91",
+        "label": "Bund Naturschutz Passau",
+        "latitude": 48.575905,
+        "longitude": 13.421852,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/8762323918"
+      },
+      {
+        "id": "c92",
+        "label": "Langer Fachgroßhandel GmbH & Co. KG",
+        "latitude": 48.571933,
+        "longitude": 13.419108,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/204864706"
+      },
+      {
+        "id": "c93",
+        "label": "Stadtwerke Passau",
+        "latitude": 48.57306,
+        "longitude": 13.419122,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/204864653"
+      },
+      {
+        "id": "c94",
+        "label": "Telepark Passau GmbH",
+        "latitude": 48.573521,
+        "longitude": 13.418307,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/341694799"
+      },
+      {
+        "id": "c95",
+        "label": "Goldener Steig",
+        "latitude": 48.56281,
+        "longitude": 13.416779,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/242276107"
+      },
+      {
+        "id": "c96",
+        "label": "H2Ortner GmbH",
+        "latitude": 48.556187,
+        "longitude": 13.419861,
+        "weight": 4,
+        "category": "company_office",
+        "osm_ref": "node/13684850501"
+      },
+      {
+        "id": "c97",
+        "label": "SWG Datensysteme GmbH",
+        "latitude": 48.55722,
+        "longitude": 13.418782,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/483056064"
+      },
+      {
+        "id": "c98",
+        "label": "Lindner Übersetzungen",
+        "latitude": 48.5611,
+        "longitude": 13.4157,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "node/14028437738"
+      },
+      {
+        "id": "c99",
+        "label": "BMW Mini Auto-Leebmann GmbH",
+        "latitude": 48.555273,
+        "longitude": 13.417739,
+        "weight": 3,
+        "category": "company_office",
+        "osm_ref": "way/200349750"
+      }
+    ]
+  },
+  "calibration_summary": {
+    "p1_clustered_count": 40,
+    "p1_g_uc_min": 0.1327,
+    "p1_g_uc_median": 0.5882,
+    "p1_g_uc_max": 0.879,
+    "p1_example_objective_clustered": 13.511267,
+    "p1_site_ranking_s4": [
+      {
+        "site": "s2",
+        "label": "Innstr./Nikolakloster",
+        "objective_clustered": 28.180873
+      },
+      {
+        "site": "s4",
+        "label": "Neue Mitte/ZOB",
+        "objective_clustered": 27.03691
+      },
+      {
+        "site": "s1",
+        "label": "Viet Spice (Innstr./Campus)",
+        "objective_clustered": 26.346609
+      },
+      {
+        "site": "s3",
+        "label": "Spitalhof/Klinikum",
+        "objective_clustered": 18.549227
+      },
+      {
+        "site": "s6",
+        "label": "Altstadt/Landratsamt",
+        "objective_clustered": 18.097506
+      },
+      {
+        "site": "s5",
+        "label": "Bahnhofstr./Hbf",
+        "objective_clustered": 16.838397
+      }
+    ],
+    "p1_budget_sweep": [
+      {
+        "budget": 5,
+        "exact_objective_clustered": 17.068166,
+        "true_objective_raw": 16.156984,
+        "selected": [
+          [
+            "s2",
+            1
+          ]
+        ],
+        "facility_count": 1,
+        "tla_matches_exact": true,
+        "exact_time_ms": 2.33
+      },
+      {
+        "budget": 6,
+        "exact_objective_clustered": 20.590743,
+        "true_objective_raw": 19.547186,
+        "selected": [
+          [
+            "s2",
+            2
+          ]
+        ],
+        "facility_count": 1,
+        "tla_matches_exact": true,
+        "exact_time_ms": 3.26
+      },
+      {
+        "budget": 7,
+        "exact_objective_clustered": 24.768474,
+        "true_objective_raw": 23.590188,
+        "selected": [
+          [
+            "s2",
+            3
+          ]
+        ],
+        "facility_count": 1,
+        "tla_matches_exact": true,
+        "exact_time_ms": 2.93
+      },
+      {
+        "budget": 8,
+        "exact_objective_clustered": 28.180873,
+        "true_objective_raw": 26.909488,
+        "selected": [
+          [
+            "s2",
+            4
+          ]
+        ],
+        "facility_count": 1,
+        "tla_matches_exact": true,
+        "exact_time_ms": 3.47
+      },
+      {
+        "budget": 9,
+        "exact_objective_clustered": 32.004379,
+        "true_objective_raw": 30.645661,
+        "selected": [
+          [
+            "s2",
+            5
+          ]
+        ],
+        "facility_count": 1,
+        "tla_matches_exact": true,
+        "exact_time_ms": 3.45
+      },
+      {
+        "budget": 10,
+        "exact_objective_clustered": 36.273705,
+        "true_objective_raw": 34.837221,
+        "selected": [
+          [
+            "s2",
+            6
+          ]
+        ],
+        "facility_count": 1,
+        "tla_matches_exact": true,
+        "exact_time_ms": 5.25
+      }
+    ]
+  }
+}
